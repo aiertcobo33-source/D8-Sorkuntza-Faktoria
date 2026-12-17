@@ -16,14 +16,22 @@ async function cargarJSON(ruta) {
   }
 }
 
+// Rutas de imagen: admite URLs completas y rutas del repositorio (con o sin "/" inicial).
+const rutaImg = p => {
+  if (!p) return p;
+  p = String(p).trim();
+  if (/^(https?:)?\/\//.test(p) || p.startsWith('data:')) return p;
+  return p.replace(/^\.?\/+/, '');
+};
+
 async function cargarEventos() {
   const d = await cargarJSON('data/eventos.json');
   EVENTOS = ((d && d.eventos) || []).filter(e => e && e.titulo && e.fecha).map(e => ({
     ...e,
     id: e.id || slug(e.fecha + '-' + e.titulo),
     categoria: e.categoria || 'Conciertos',
-    cartel: e.cartel || e.banner,
-    banner: e.banner || e.cartel,
+    cartel: rutaImg(e.cartel || e.banner),
+    banner: rutaImg(e.banner || e.cartel),
     descripcion: Array.isArray(e.descripcion) ? e.descripcion : []
   }));
 }
