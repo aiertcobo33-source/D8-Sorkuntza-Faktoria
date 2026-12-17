@@ -2,7 +2,7 @@
 # IMPORTANTE: cambia TU-USUARIO/NOMBRE-DEL-REPO por tu repositorio real.
 backend:
   name: github
-  repo: TU-USUARIO/NOMBRE-DEL-REPO
+  repo: aiertcobo33-source/D8-Sorkuntza-Faktoria
   branch: main
   # base_url: https://TU-WORKER.workers.dev   # opcional: login con botón de GitHub (ver README)
 
@@ -10,7 +10,7 @@ locale: es
 publish_mode: simple
 media_folder: img/uploads
 public_folder: img/uploads
-site_url: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/
+site_url: https://aiertcobo33-source.github.io/D8-Sorkuntza-Faktoria/
 
 collections:
   - name: eventos
