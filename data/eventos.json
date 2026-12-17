@@ -7,6 +7,10 @@
       "categoria": "Danza",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/09/Copia-de-PLantilla-FLamencoCORREGIDO1-930x620.png",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/09/Copia-de-PLantilla-FLamencoCORREGIDO1-930x620.png",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -85,6 +89,10 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/11/SPANISH-DEATH-METAL-UNION-BILBAO-Cartel-930x620.png",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/11/SPANISH-DEATH-METAL-UNION-BILBAO-Cartel-930x620.png",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -94,6 +102,10 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/12/KOP-AgainstYou-930x620.jpeg",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/12/KOP-AgainstYou-930x620.jpeg",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -103,6 +115,10 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/08/BTN27-Dea-Matrona-Post-Bilbao-1080x1350px-1-930x620.png",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/08/BTN27-Dea-Matrona-Post-Bilbao-1080x1350px-1-930x620.png",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -112,6 +128,10 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/11/AvalanchArgion-03_04_2027-930x620.png",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/11/AvalanchArgion-03_04_2027-930x620.png",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -121,6 +141,10 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-15-at-10.51.17-930x620.jpeg",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-15-at-10.51.17-930x620.jpeg",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     },
     {
@@ -130,6 +154,22 @@
       "categoria": "Conciertos",
       "cartel": "https://www.d8sf.eus/wp-content/uploads/2026/08/CartelRPGKalerizo-930x620.jpeg",
       "banner": "https://www.d8sf.eus/wp-content/uploads/2026/08/CartelRPGKalerizo-930x620.jpeg",
+      "hora": "",
+      "precio": "",
+      "lugar": "",
+      "entradas": "",
+      "descripcion": []
+    },
+    {
+      "titulo": "telezorroza",
+      "fecha": "2026-12-21",
+      "categoria": "Conciertos",
+      "cartel": "/img/uploads/IMG_8740.png",
+      "banner": "/img/uploads/IMG_8740.png",
+      "hora": "21:00",
+      "precio": "Gratis",
+      "lugar": "",
+      "entradas": "",
       "descripcion": []
     }
   ]
