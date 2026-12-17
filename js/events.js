@@ -24,16 +24,22 @@ const rutaImg = p => {
   return p.replace(/^\.?\/+/, '');
 };
 
+// WordPress guardó versiones recortadas (-930x620, -220x300...). Probamos primero la imagen original completa.
+const aOriginal = p => /wp-content\/uploads\//.test(p || '') ? p.replace(/-\d+x\d+(\.[a-z0-9]+)$/i, '$1') : p;
+
 async function cargarEventos() {
   const d = await cargarJSON('data/eventos.json');
-  EVENTOS = ((d && d.eventos) || []).filter(e => e && e.titulo && e.fecha).map(e => ({
-    ...e,
-    id: e.id || slug(e.fecha + '-' + e.titulo),
-    categoria: e.categoria || 'Conciertos',
-    cartel: rutaImg(e.cartel || e.banner),
-    banner: rutaImg(e.banner || e.cartel),
-    descripcion: Array.isArray(e.descripcion) ? e.descripcion : []
-  }));
+  EVENTOS = ((d && d.eventos) || []).filter(e => e && e.titulo && e.fecha).map(e => {
+    const c = rutaImg(e.cartel || e.banner), b = rutaImg(e.banner || e.cartel);
+    return {
+      ...e,
+      id: e.id || slug(e.fecha + '-' + e.titulo),
+      categoria: e.categoria || 'Conciertos',
+      cartel: aOriginal(c), cartelFb: c,
+      banner: aOriginal(b), bannerFb: b,
+      descripcion: Array.isArray(e.descripcion) ? e.descripcion : []
+    };
+  });
 }
 
 const parseFecha = s => { const [y, m, d] = String(s).slice(0, 10).split('-').map(Number); return new Date(y, m - 1, d); };
