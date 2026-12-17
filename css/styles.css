@@ -110,7 +110,7 @@ a { color: inherit; }
 .posters { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.75rem; }
 .poster { display: flex; flex-direction: column; text-decoration: none; background: var(--ink); border-radius: var(--radius); overflow: hidden; transition: transform .25s; }
 .poster:hover { transform: translateY(-6px); }
-.poster img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.poster img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: #0e0c2b; }
 .poster-info { display: flex; flex-direction: column; gap: .15rem; padding: 1rem 1.1rem 1.2rem; }
 .poster-info time { color: var(--sun); font-weight: 700; font-size: .95rem; }
 .poster-info strong { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.15; }
@@ -186,7 +186,7 @@ address a { color: var(--magenta); font-weight: 700; }
 .agenda { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.75rem; }
 .agenda-card { display: flex; flex-direction: column; text-decoration: none; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 12px rgba(21,18,59,.08); transition: transform .25s; }
 .agenda-card:hover { transform: translateY(-5px); }
-.agenda-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.agenda-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--ink); }
 .agenda-card div { padding: 1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .2rem; }
 .agenda-card time { color: var(--magenta); font-weight: 700; }
 .agenda-card h2 { font-family: var(--font-display); font-size: 1.4rem; line-height: 1.15; margin: 0; }
@@ -195,7 +195,7 @@ address a { color: var(--magenta); font-weight: 700; }
 
 /* Evento */
 .evento { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
-.evento-cartel { width: 100%; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(21,18,59,.25); }
+.evento-cartel { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(21,18,59,.25); }
 .evento-info h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.05; letter-spacing: -.02em; margin: .5rem 0 1.2rem; }
 .evento-info p { max-width: 40rem; }
 .tag { display: inline-block; background: var(--ink); color: var(--white); padding: .25rem .9rem; border-radius: 999px; text-decoration: none; font-size: .9rem; font-weight: 700; }
