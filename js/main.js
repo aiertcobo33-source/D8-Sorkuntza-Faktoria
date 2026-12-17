@@ -18,7 +18,7 @@
 
   const cartelCard = e => `
     <a class="poster" href="${urlEvento(e)}">
-      <img src="${esc(e.cartel)}" alt="Cartel de ${esc(e.titulo)}" loading="lazy">
+      <img src="${esc(e.cartel)}" data-fb="${esc(e.cartelFb)}" alt="Cartel de ${esc(e.titulo)}" loading="lazy">
       <div class="poster-info">
         <time datetime="${e.fecha}">${fechaCorta(e)}</time>
         <strong>${esc(e.titulo)}</strong>
@@ -33,7 +33,7 @@
     const n = lista[0], hero = $('hero-poster');
     if (!n) { hero.remove(); return; }
     hero.href = urlEvento(n);
-    hero.innerHTML = `<img src="${esc(n.cartel)}" alt="Cartel de ${esc(n.titulo)}">
+    hero.innerHTML = `<img src="${esc(n.cartel)}" data-fb="${esc(n.cartelFb)}" alt="Cartel de ${esc(n.titulo)}">
       <span class="hero-poster-label">Próximo concierto · ${fechaCorta(n)}</span>`;
   }
 
@@ -48,7 +48,7 @@
       .sort((a, b) => parseFecha(a.fecha) - parseFecha(b.fecha));
     $('agenda-list').innerHTML = lista.map(e => `
       <a class="agenda-card${esPasado(e) ? ' is-past' : ''}" href="${urlEvento(e)}">
-        <img src="${esc(e.banner)}" alt="Cartel de ${esc(e.titulo)}" loading="lazy">
+        <img src="${esc(e.banner)}" data-fb="${esc(e.bannerFb)}" alt="Cartel de ${esc(e.titulo)}" loading="lazy">
         <div>
           <time datetime="${e.fecha}">${fechaCorta(e)}${esPasado(e) ? ' · Finalizado' : ''}</time>
           <h2>${esc(e.titulo)}</h2>
@@ -70,7 +70,7 @@
     const filas = [['Fecha', fechaLarga(e)], ['Lugar', e.lugar], ['Hora', e.hora], ['Precio', e.precio]]
       .filter(f => f[1]).map(f => `<dt>${f[0]}</dt><dd>${esc(f[1])}</dd>`).join('');
     $('evento').innerHTML = `
-      <img class="evento-cartel" src="${esc(e.cartel)}" alt="Cartel de ${esc(e.titulo)}">
+      <img class="evento-cartel" src="${esc(e.cartel)}" data-fb="${esc(e.cartelFb)}" alt="Cartel de ${esc(e.titulo)}">
       <div class="evento-info">
         <a class="tag" href="agenda.html?cat=${encodeURIComponent(e.categoria)}">${esc(e.categoria)}</a>
         <h1>${esc(e.titulo)}</h1>
