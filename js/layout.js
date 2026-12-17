@@ -1,4 +1,10 @@
 // Cabecera y pie compartidos por todas las páginas. Se editan aquí una sola vez.
+// Si una imagen original no existe, se usa la versión redimensionada (data-fb)
+document.addEventListener('error', ev => {
+  const i = ev.target;
+  if (i && i.tagName === 'IMG' && i.dataset.fb) { const fb = i.dataset.fb; delete i.dataset.fb; i.src = fb; }
+}, true);
+
 (() => {
   const page = document.body.dataset.page || '';
   const link = (href, id, text, cls = '') =>
